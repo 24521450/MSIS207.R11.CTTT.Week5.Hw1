@@ -1,5 +1,5 @@
 {
-  "name": "msis207-week5-ex1",
+  "name": "msis207-week5-hw1",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -12,7 +12,8 @@
     "build": "vite build",
     "seed": "node --env-file-if-exists=.env backend/seed.js",
     "migrate:likes": "node --env-file-if-exists=.env backend/migrate-likes.js",
-    "test": "node --env-file-if-exists=.env --test"
+    "test": "node --env-file-if-exists=.env --test",
+    "test:browser": "node --env-file-if-exists=.env scripts/check-browser.js"
   },
   "dependencies": {
     "express": "^5.1.0",
@@ -21,6 +22,7 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "playwright": "^1.65.2",
     "vite": "^7.0.0"
   }
 }
