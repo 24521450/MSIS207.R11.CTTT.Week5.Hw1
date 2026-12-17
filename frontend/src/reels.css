@@ -81,3 +81,22 @@ button span { margin-left: 4px; font-variant-numeric: tabular-nums; }
   .marquee-track { animation: none; }
   .marquee-track span + span { display: none; }
 }
+.sidebar a { color: #dfff80; display: inline-flex; min-height: 44px; align-items: center; }
+.filters { display: grid; gap: .6rem; margin-top: 1rem; }
+.filters fieldset { border: 0; padding: 0; margin: 0; }
+.filters legend { margin-bottom: .4rem; }
+.filters button { font-size: .875rem; padding-inline: .65rem; margin: 0 .2rem .2rem 0; }
+.filters button[aria-pressed=true] { outline: 2px solid #c5e562; outline-offset: -3px; }
+.filters select { display: block; color: #f4f4ee; background: #23252d; min-height: 44px; padding: 0 .65rem; margin-top: .3rem; }
+.telemetry { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+.telemetry div { background: #101113; border: 1px solid #aaa; padding: .35rem .65rem; border-radius: .5rem; }
+.telemetry dt { font-size: .75rem; }
+.telemetry dd { margin: .2rem 0 0; font-weight: 700; }
+@media (max-width:700px) {
+  .sidebar { position: sticky; top: 0; background: #101113; pointer-events: auto; padding: .55rem .8rem; }
+  .sidebar h1 { font-size: 1.15rem; }
+  .sidebar a { font-size: .85rem; }
+  .filters { display: flex; flex-wrap: wrap; margin: 0; }
+  .feed, .reel { height: calc(100dvh - 152px); }
+  .reel-details { padding: 1rem; }
+}
